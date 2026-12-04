@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TripTales — Travel Stories &amp; Nature Adventures</title>
+  <meta
+    name="description"
+    content="TripTales is a warm, community-driven travel blog where explorers share stories from Ooty, Kerala, Manali, Goa, and beyond."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="TripTales Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </span>
+        <span class="brand-name">TripTales</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#explore" class="nav-link">Explore</a></li>
+          <li><a href="#share-story" class="nav-link">Share Your Story</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home" aria-labelledby="hero-heading">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="hero-badge">Wander &bull; Write &bull; Inspire</span>
+        <h1 id="hero-heading" class="hero-title">
+          Every Journey Leaves a Story Worth Sharing
+        </h1>
+        <p class="hero-subtitle">
+          Discover misty tea hills, serene backwaters, Himalayan trails, and sunlit beaches—or add your own unforgettable travel memory to our community journal.
+        </p>
+        <div class="hero-actions">
+          <a href="#explore" class="btn btn-primary">Explore Stories</a>
+          <a href="#share-story" class="btn btn-secondary">Share Your Story</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stories-section" id="explore" aria-labelledby="explore-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Featured Destinations</span>
+            <h2 id="explore-heading" class="section-title">Travel Stories</h2>
+            <p class="section-description">
+              Browse real moments from fellow travelers across India's most loved landscapes.
+            </p>
+          </div>
+          <div class="story-counter" aria-live="polite">
+            <span id="story-count">4</span> Stories Shared
+          </div>
+        </div>
+
+        <div class="stories-grid" id="stories-grid">
+          <article class="story-card">
+            <div class="card-media">
+              <img
+                src="images/ooty.jpg"
+                alt="Misty green tea plantations in Ooty at sunrise"
+                class="card-image"
+              />
+              <span class="card-tag">Hill Station</span>
+            </div>
+            <div class="card-body">
+              <p class="card-location">
+                <svg class="location-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Ooty, Tamil Nadu
+              </p>
+              <h3 class="card-title">Misty Mornings in the Nilgiri Tea Gardens</h3>
+              <p class="card-text">
+                Waking up to cool mountain air and rolling emerald tea slopes felt like stepping into a watercolor painting. A slow ride on the heritage toy train and hot cardamom tea at Doddabetta Peak made the trip unforgettable.
+              </p>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <div class="card-media">
+              <img
+                src="images/kerala.jpg"
+                alt="Traditional wooden houseboat cruising the calm Kerala backwaters at sunset"
+                class="card-image"
+              />
+              <span class="card-tag">Backwaters</span>
+            </div>
+            <div class="card-body">
+              <p class="card-location">
+                <svg class="location-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Alleppey, Kerala
+              </p>
+              <h3 class="card-title">Drifting Through Golden Backwaters</h3>
+              <p class="card-text">
+                Gliding silently along palm-fringed canals on a traditional houseboat was pure peace. As the sky turned amber over Vembanad Lake, fresh coconut water and gentle ripples reminded us to slow down and soak in the moment.
+              </p>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <div class="card-media">
+              <img
+                src="images/manali.jpg"
+                alt="Snow-capped Himalayan peaks and pine forests in Manali"
+                class="card-image"
+              />
+              <span class="card-tag">Mountains</span>
+            </div>
+            <div class="card-body">
+              <p class="card-location">
+                <svg class="location-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Manali, Himachal Pradesh
+              </p>
+              <h3 class="card-title">Chasing Snowfall in Solang Valley</h3>
+              <p class="card-text">
+                Surrounded by towering snow-dusted peaks and crisp pine-scented air, every bend along the Beas River looked cinematic. Cozy riverside cafes in Old Manali were the warmest refuge after a day exploring mountain trails.
+              </p>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <div class="card-media">
+              <img
+                src="images/goa.jpg"
+                alt="Golden sandy beach with swaying palm trees in Goa at sunset"
+                class="card-image"
+              />
+              <span class="card-tag">Coastal</span>
+            </div>
+            <div class="card-body">
+              <p class="card-location">
+                <svg class="location-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Palolem, Goa
+              </p>
+              <h3 class="card-title">Sunset Walks Along Palolem Shore</h3>
+              <p class="card-text">
+                Soft golden sand, swaying coconut palms, and colorful fishing boats set the pace for an easy coastal escape. Watching the Arabian Sea glow tangerine at dusk with acoustic music drifting from the shacks felt timeless.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="share-section" id="share-story" aria-labelledby="share-heading">
+      <div class="container share-layout">
+        <div class="share-intro">
+          <span class="section-kicker">Community Journal</span>
+          <h2 id="share-heading" class="section-title">Share Your Travel Story</h2>
+          <p class="share-lead">
+            Have a favorite mountain trail, hidden beach, or unforgettable road trip? Add your story below and see it appear live on TripTales right away—no page refresh needed.
+          </p>
+          <ul class="share-tips">
+            <li>Include a vivid, memorable title for your trip.</li>
+            <li>Mention the destination city, town, or region.</li>
+            <li>Describe what made the place special to you.</li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <form id="story-form" novalidate>
+            <div class="form-group">
+              <label for="story-title" class="form-label">
+                Travel Story Title <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="story-title"
+                name="title"
+                class="form-input"
+                placeholder="e.g., Sunrise Over Kodaikanal Valley"
+                maxlength="100"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="story-destination" class="form-label">
+                Destination Name <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="story-destination"
+                name="destination"
+                class="form-input"
+                placeholder="e.g., Kodaikanal, Tamil Nadu"
+                maxlength="80"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="story-description" class="form-label">
+                Story Description <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="story-description"
+                name="description"
+                class="form-textarea"
+                rows="4"
+                placeholder="Write about the sights, flavors, and favorite moments from your journey..."
+                maxlength="500"
+              ></textarea>
+            </div>
+
+            <div
+              id="form-feedback"
+              class="form-feedback"
+              role="alert"
+              aria-live="polite"
+              hidden
+            ></div>
+
+            <button type="submit" class="btn btn-primary btn-submit" id="submit-story-btn">
+              Submit Story
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-header">
+          <span class="section-kicker">Our Mission</span>
+          <h2 id="about-heading" class="section-title">About TripTales</h2>
+          <p class="about-summary">
+            TripTales was created for curious travelers who believe the best guides are honest stories from real people. Whether you're planning a misty hill retreat or a quiet coastal getaway, we bring nature lovers together one tale at a time.
+          </p>
+        </div>
+
+        <div class="about-highlights">
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">&#9968;</div>
+            <h3>Scenic Destinations</h3>
+            <p>
+              From southern tea hills to northern snow peaks, explore landscapes that spark curiosity and calm.
+            </p>
+          </article>
+
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">&#9998;</div>
+            <h3>Beginner-Friendly Sharing</h3>
+            <p>
+              Post your favorite travel memories in seconds with our clean, instant story builder.
+            </p>
+          </article>
+
+          <article class="highlight-card">
+            <div class="highlight-icon" aria-hidden="true">&#127757;</div>
+            <h3>Traveler Community</h3>
+            <p>
+              Read authentic moments written by fellow explorers and inspire someone's next adventure.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">TripTales</span>
+        <p class="footer-tagline">Capturing journeys, landscapes, and memories worth revisiting.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#explore">Explore</a>
+        <a href="#share-story">Share Your Story</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <p class="footer-copyright">
+        &copy; 2026 TripTales. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
